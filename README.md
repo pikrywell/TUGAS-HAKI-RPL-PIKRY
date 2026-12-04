@@ -18,11 +18,11 @@ Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu p
 
 <h2>Objek Yang Dilindungi</h2>
 <p>
-Kode Sumber (Source Code) HTML, CSS dan JavaScript untuk antarmuka pengguna (frontend) dan Supabase (backend).
+-Kode Sumber (Source Code) HTML, CSS dan JavaScript untuk antarmuka pengguna (frontend) dan Supabase (backend).
 </p>
 
 <p>
-Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).
+-Desain Antarmuka (UI/UX Design) yang dibuat menggunakan Figma (file layout, skema warna, dan ikon kustom).
 </p>
 
 <h2>Pernyataan Hak Cipta</h2>
