@@ -11,7 +11,7 @@
     Stok HF florist adalah aplikasi berbasis website yang dirancang untuk membantu pengelolaan persediaan barang pada usaha florist. Aplikasi ini menyediakan fitur login, dashboard untuk memantau jumlah stok, menambahkan stok, mengurangi stok, dan mencari barang. Data barang disimpan secara online menggunakan cloud Supabase.
 </p>
 
-<h1>Analisis Perlindungan HAKI Produk</h1>
+<h1> Perlindungan HAKI Produk</h1>
 
 <h2>Hak Cipta (Copyright)</h2>
 
@@ -35,6 +35,8 @@
 <p>
     Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya, serta tulisan “STOK HF FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.
 </p>
+
+<img src="
 
 <p><b>Fungsi Perlindungan:</b></p>
 
