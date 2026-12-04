@@ -39,7 +39,7 @@ Hak Cipta &copy; 2026 oleh Pikry Dwy Aryady. Seluruh hak dilindungi undang-undan
 <p>
 Logo menampilkan rangkaian bunga dalam kotak dengan kupu-kupu di atasnya, serta tulisan “STOK HF FLORIST” sebagai identitas sistem pengelolaan stok HF Florist.
 </p>
-<imgsrc="quality_restoration_20261119203836917.jpg.jpeg"alt="logo StokHFFlorist" >
+<img src="quality_restoration_20261119203836917.jpg.jpeg" alt="Logo Stok HF Florist" width="200">
 <h2>Fungsi Perlindungan</h2>
 <p>
 Mencegah pengembang lain membuat aplikasi serupa dengan nama atau logo yang membingungkan konsumen.
